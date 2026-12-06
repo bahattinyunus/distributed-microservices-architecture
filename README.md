@@ -121,3 +121,7 @@ Sisteme rastgele hatalar enjekte edilerek **Blast Radius** (Etki Alanı) analizi
   <br/>
   <sub>Engineering Excellence Series | **© 2026 arch-yunus** | "Complex systems that work are invariably found to have evolved from simple systems that worked."</sub>
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
